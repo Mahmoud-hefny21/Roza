@@ -1,0 +1,12 @@
+# Stock placeholders under the [Unsplash License](https://unsplash.com/license)
+
+- [hero.jpg](https://images.unsplash.com/photo-1482517967863-00e15c9b44be)
+- [couple-01.jpg](https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2)
+- [memory-01.jpg](https://images.unsplash.com/photo-1442512595331-e89e73853f31)
+- [memory-02.jpg](https://images.unsplash.com/photo-1490750967868-88aa4486c946)
+- [memory-03.jpg](https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1)
+- [memory-04.jpg](https://images.unsplash.com/photo-1473116763249-2faaef81ccda)
+- [memory-05.jpg](https://images.unsplash.com/photo-1519671482749-fd09be7ccebf)
+- [tree-01.jpg](https://images.unsplash.com/photo-1512909006721-3d6018887383)
+- [tree-02.jpg](https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00)
+- [background.jpg](https://images.unsplash.com/photo-1475274047050-1d0c0975c63e)
