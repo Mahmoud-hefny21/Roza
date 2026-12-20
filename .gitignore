@@ -8,3 +8,5 @@ next-env.d.ts
 .vercel/
 *.log
 Our-Little-Story.zip
+.vercel
+.env*
