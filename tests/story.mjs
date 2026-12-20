@@ -321,7 +321,16 @@ try {
     await p.waitForFunction(
       () => document.querySelector("audio")?.currentTime > 0,
     );
-    console.log("Passed locked, invalid and valid password checks");
+    // A correct password is remembered: after a reload the story opens without the gate.
+    const cookie = (await p.context().cookies()).find(
+      (c) => c.name === "story_unlocked",
+    );
+    assert(cookie?.httpOnly && !cookie.value.includes(pass));
+    await p.reload();
+    await p.click(".cta");
+    await p.waitForSelector("#Beginning");
+    assert.equal(await p.locator(".gate").count(), 0);
+    console.log("Passed locked, invalid, valid and returning session checks");
   });
   assert.deepEqual(errors, []);
 } finally {
