@@ -36,7 +36,7 @@ function ReadingProgress() {
 }
 type Props = {
   content: Story | null;
-  hint: string;
+  hints: string[];
   intro: Pick<Story["hero"], "title" | "subtitle" | "cover" | "portrait"> & {
     initials: [string, string];
   };
@@ -64,7 +64,7 @@ export default function Book(props: Props) {
     </MotionConfig>
   );
 }
-function Pages({ content: s, intro, unlock, hint }: PagesProps) {
+function Pages({ content: s, intro, unlock, hints }: PagesProps) {
   const cue = useCue();
   const [secret, reveal] = useState(false);
   const x = useMotionValue(0),
@@ -180,7 +180,7 @@ function Pages({ content: s, intro, unlock, hint }: PagesProps) {
           <AnimatePresence>
             {gate && (
               <Password
-                hint={hint}
+                hints={hints}
                 unlock={unlock}
                 enter={enter}
                 close={() => prompt(false)}

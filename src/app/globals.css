@@ -1719,6 +1719,11 @@ body:has(dialog[open]) main * {
   line-height: 1.5;
   text-wrap: balance;
 }
+.lockCard details p {
+  min-height: 0;
+  font-size: inherit;
+  margin: 0 auto 6px;
+}
 .lockCard summary {
   cursor: pointer;
   list-style: none;

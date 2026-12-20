@@ -12,12 +12,12 @@ const replies = [
 ];
 
 export default function Password({
-  hint,
+  hints,
   unlock,
   enter,
   close,
 }: {
-  hint: string;
+  hints: string[];
   unlock: (value: string) => Promise<boolean>;
   enter: () => void;
   close: () => void;
@@ -184,10 +184,12 @@ export default function Password({
                 ? "Try again"
                 : "Unlock our story"}
         </button>
-        {hint && (
+        {hints.length > 0 && (
           <details>
             <summary>Need a hint?</summary>
-            {hint}
+            {hints.slice(0, attempts + 1).map((h) => (
+              <p key={h}>{h}</p>
+            ))}
           </details>
         )}
       </motion.form>

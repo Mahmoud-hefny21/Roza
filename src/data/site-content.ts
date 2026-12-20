@@ -7,7 +7,12 @@ export const site = {
   giftNote:
     "You unwrapped every box, Rozan. Here is the one thing I could never wrap: my heart, my prayers for you, and a promise to always stand beside you.",
   password: {
-    hint: "Think of our first coffee. Day, then month. Four digits.",
+    // One more hint opens after each wrong try.
+    hints: [
+      "Not a date, not a place. It's a name: four little letters you've said a thousand times.",
+      "Read only the first letters: Dreams Of Days, Yours.",
+      "Start with \"Do\", end with \"dy\". The name you call me when you smile.",
+    ],
     enabled: !!process.env.STORY_PASSWORD,
     hours: 12,
   },

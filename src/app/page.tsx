@@ -102,7 +102,7 @@ export default async function Page() {
     <Book
       content={unlocked ? story : null}
       intro={{ title, subtitle, cover, portrait, initials }}
-      hint={story.password.hint}
+      hints={story.password.hints}
       unlock={unlock}
     />
   );
